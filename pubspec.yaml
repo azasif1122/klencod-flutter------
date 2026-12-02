@@ -1,0 +1,19 @@
+name: lamst_fn_decor
+description: لمسة فن للديكورات وأعمال الحديد والخشب - جدولة ونشر الصور
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+  webview_flutter: ^4.13.1
+  url_launcher: ^6.3.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/index.html
